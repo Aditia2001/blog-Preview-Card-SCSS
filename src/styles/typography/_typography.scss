@@ -1,0 +1,47 @@
+@use "../../variables" as v;
+@font-face {
+  font-family: "Figtree-ExtraBold";
+  font-style: normal;
+  font-weight: normal;
+  src: url(./Assets/Fonts/Figtree-ExtraBold.ttf) format("truetype");
+}
+
+@font-face {
+  font-family: "Figtree-Medium";
+  font-style: normal;
+  font-weight: normal;
+  src: url(./Assets/Fonts/Figtree-Medium.ttf) format("truetype");
+}
+
+.textPreset {
+  &--1 {
+    font-size: 24px;
+    font-family: "Figtree-ExtraBold";
+    line-height: 150%;
+    letter-spacing: 0;
+  }
+  &--2 {
+    font-size: 16px;
+    font-family: "Figtree-Medium";
+    line-height: 150%;
+    letter-spacing: 0;
+  }
+  &--3 {
+    font-size: 14px;
+    font-family: "Figtree-Medium";
+    line-height: 150%;
+    letter-spacing: 0;
+  }
+  &--3-ExtraBold {
+    font-size: 14px;
+    font-family: "Figtree-ExtraBold";
+    line-height: 150%;
+    letter-spacing: 0;
+  }
+}
+
+%label {
+  padding: 4px 12px;
+  background-color: v.$yellow;
+  border-radius: 4px;
+}

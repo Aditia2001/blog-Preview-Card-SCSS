@@ -1,0 +1,262 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+
+body {
+  line-height: 1;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+blockquote,
+q {
+  quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+@font-face {
+  font-family: "Figtree-ExtraBold";
+  font-style: normal;
+  font-weight: normal;
+  src: url(./Assets/Fonts/Figtree-ExtraBold.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Figtree-Medium";
+  font-style: normal;
+  font-weight: normal;
+  src: url(./Assets/Fonts/Figtree-Medium.ttf) format("truetype");
+}
+.textPreset--1 {
+  font-size: 24px;
+  font-family: "Figtree-ExtraBold";
+  line-height: 150%;
+  letter-spacing: 0;
+}
+.textPreset--2 {
+  font-size: 16px;
+  font-family: "Figtree-Medium";
+  line-height: 150%;
+  letter-spacing: 0;
+}
+.textPreset--3 {
+  font-size: 14px;
+  font-family: "Figtree-Medium";
+  line-height: 150%;
+  letter-spacing: 0;
+}
+.textPreset--3-ExtraBold {
+  font-size: 14px;
+  font-family: "Figtree-ExtraBold";
+  line-height: 150%;
+  letter-spacing: 0;
+}
+
+.card__label {
+  padding: 4px 12px;
+  background-color: #f4d04e;
+  border-radius: 4px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  gap: 24px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  border: 1px solid black;
+  box-shadow: 8px 8px 0px 0px rgb(0, 0, 0);
+  width: 327px;
+  padding: 24px;
+}
+@media screen and (min-width: 600px) {
+  .card {
+    width: 384px;
+  }
+}
+@media screen and (max-width: 600px) {
+  .card__label {
+    font-size: 12px;
+  }
+}
+.card__author {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  gap: 12px;
+}
+.card__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  gap: 12px;
+}
+.card__content--title {
+  color: #111111;
+}
+@media screen and (max-width: 600px) {
+  .card__content--title {
+    font-size: 20px;
+  }
+}
+.card__content--title:hover {
+  color: #f4d04e;
+}
+.card__content--date {
+  color: #111111;
+}
+@media screen and (max-width: 600px) {
+  .card__content--date {
+    font-size: 12px;
+  }
+}
+.card__content--desc {
+  color: #6b6b6b;
+}
+@media screen and (max-width: 600px) {
+  .card__content--desc {
+    font-size: 14px;
+  }
+}
+
+body {
+  background-color: #f4d04e;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.image--blog {
+  width: 100%;
+  height: 200px;
+}/*# sourceMappingURL=main.css.map */

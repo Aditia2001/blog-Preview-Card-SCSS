@@ -1,0 +1,52 @@
+@use "../../variables" as v;
+@use "../../styles/typography/typography" as typo;
+@use "../../utils" as utils;
+
+.card {
+  @include utils.flex(column, start, start);
+  gap: 24px;
+  background-color: v.$white;
+  border-radius: 20px;
+  border: 1px solid black;
+  box-shadow: 8px 8px 0px 0px rgba(0, 0, 0, 1);
+  width: 327px;
+  padding: 24px;
+  @media screen and (min-width: 600px) {
+    width: 384px;
+  }
+  &__label {
+    @extend %label;
+    @media screen and (max-width: 600px) {
+      font-size: 12px;
+    }
+  }
+  &__author {
+    @include utils.flex(row, start, center);
+    gap: 12px;
+  }
+  &__content {
+    @include utils.flex(column, start, start);
+    gap: 12px;
+    &--title {
+      color: v.$Gray-950;
+      @media screen and (max-width: 600px) {
+        font-size: 20px;
+      }
+      &:hover {
+        color: v.$yellow;
+      }
+    }
+    &--date {
+      color: v.$Gray-950;
+      @media screen and (max-width: 600px) {
+        font-size: 12px;
+      }
+    }
+    &--desc {
+      color: v.$Gray-500;
+      @media screen and (max-width: 600px) {
+        font-size: 14px;
+      }
+    }
+  }
+}
